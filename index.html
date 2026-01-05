@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoFix - Commercial Vehicle Breakdown Assistance | 24/7 Pan-India Support</title>
+    <meta name="description" content="India's largest commercial vehicle breakdown assistance network. 24/7 on-road repairs, emergency fuel, towing & replacement vehicles. 8500+ pincodes. Call now.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined|Material+Icons" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#fff7ed',
+                            100: '#ffedd5',
+                            200: '#fed7aa',
+                            300: '#fdba74',
+                            400: '#fb923c',
+                            500: '#f97316',
+                            600: '#ea580c',
+                            700: '#c2410c',
+                            800: '#9a3412',
+                            900: '#7c2d12',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        /* Smooth scroll */
+        html { scroll-behavior: smooth; }
+
+        /* Logo marquee animation */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .logo-marquee {
+            animation: scroll 30s linear infinite;
+        }
+        .logo-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Gradient backgrounds */
+        .gradient-hero {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+        }
+        .gradient-orange {
+            background: linear-gradient(135deg, #f97316 0%, #ea580c 100%);
+        }
+        .gradient-dark {
+            background: linear-gradient(180deg, #111827 0%, #1f2937 100%);
+        }
+
+        /* Card hover effects */
+        .service-card {
+            transition: all 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        /* Stats counter animation */
+        .stat-number {
+            background: linear-gradient(135deg, #f97316 0%, #f59e0b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Pulse animation for live indicator */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.8); opacity: 1; }
+            100% { transform: scale(2); opacity: 0; }
+        }
+        .pulse-ring::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            background: currentColor;
+            animation: pulse-ring 1.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-800 antialiased">
+
+    <!-- Top Bar -->
+    <div class="bg-gray-900 text-white text-sm py-2.5 border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                    </span>
+                    <span class="text-green-400 font-medium">24/7 Support Active</span>
+                </div>
+                <a href="tel:1800XXXXXXX" class="flex items-center gap-1.5 text-white font-semibold hover:text-primary-400 transition-colors">
+                    <span class="material-icons-outlined text-base">call</span>
+                    1800-309-XXXX
+                    <span class="text-xs text-gray-400">(Toll Free)</span>
+                </a>
+            </div>
+            <div class="flex items-center gap-4 text-gray-400 text-xs">
+                <a href="#" class="hover:text-white transition-colors">Become a Partner</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-white transition-colors">Track Request</a>
+                <span class="text-gray-600">|</span>
+                <a href="#" class="hover:text-white transition-colors">Careers</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white sticky top-0 z-50 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-2.5">
+                <div class="w-11 h-11 gradient-orange rounded-xl flex items-center justify-center shadow-lg shadow-orange-500/30">
+                    <span class="material-icons text-white text-2xl">build</span>
+                </div>
+                <div>
+                    <span class="text-2xl font-bold text-gray-900">Auto<span class="text-primary-500">Fix</span></span>
+                    <span class="block text-[10px] text-gray-500 font-medium -mt-1 tracking-wide">COMMERCIAL VEHICLE RESCUE</span>
+                </div>
+            </a>
+
+            <div class="hidden lg:flex items-center gap-8 text-sm font-medium">
+                <a href="#services" class="text-gray-600 hover:text-primary-500 transition-colors">Services</a>
+                <a href="#how-it-works" class="text-gray-600 hover:text-primary-500 transition-colors">How It Works</a>
+                <a href="#coverage" class="text-gray-600 hover:text-primary-500 transition-colors">Coverage</a>
+                <a href="#fleet" class="text-gray-600 hover:text-primary-500 transition-colors">For Fleets</a>
+                <a href="#about" class="text-gray-600 hover:text-primary-500 transition-colors">About Us</a>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <a href="tel:1800XXXXXXX" class="hidden sm:flex items-center gap-2 px-5 py-2.5 border-2 border-gray-200 rounded-full text-sm font-semibold text-gray-700 hover:border-primary-500 hover:text-primary-500 transition-all">
+                    <span class="material-icons-outlined text-lg">support_agent</span>
+                    Contact Us
+                </a>
+                <a href="#request" class="gradient-orange text-white px-6 py-2.5 rounded-full text-sm font-semibold shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all flex items-center gap-2">
+                    <span class="material-icons text-lg">bolt</span>
+                    Get Help Now
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="gradient-hero text-white relative overflow-hidden">
+        <!-- Background Pattern -->
+        <div class="absolute inset-0 opacity-10">
+            <svg width="100%" height="100%">
+                <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="white" stroke-width="0.5"/>
+                </pattern>
+                <rect width="100%" height="100%" fill="url(#grid)"/>
+            </svg>
+        </div>
+
+        <!-- Floating elements -->
+        <div class="absolute top-20 right-20 w-72 h-72 bg-primary-500/20 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-20 w-96 h-96 bg-blue-500/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 py-16 lg:py-24 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+                <div class="space-y-8">
+                    <!-- Badge -->
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2">
+                        <span class="flex items-center gap-1.5 text-primary-400 text-sm font-semibold">
+                            <span class="material-icons text-base">verified</span>
+                            India's #1
+                        </span>
+                        <span class="text-white/80 text-sm">Commercial Vehicle RSA Network</span>
+                    </div>
+
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-tight">
+                        Your Fleet Stops.
+                        <span class="block text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-yellow-400">
+                            We Get It Moving.
+                        </span>
+                    </h1>
+
+                    <p class="text-lg lg:text-xl text-gray-300 leading-relaxed max-w-xl">
+                        Breakdowns don't wait. Neither do we. <strong class="text-white">Pan-India network of 2,400+ mechanics</strong> ready to rescue your trucks, trailers & commercial vehicles — anytime, anywhere.
+                    </p>
+
+                    <!-- Key benefits -->
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3">
+                            <span class="material-icons-outlined text-primary-400">schedule</span>
+                            <span class="text-sm"><strong class="text-white">45 min</strong> avg. response</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3">
+                            <span class="material-icons-outlined text-primary-400">location_on</span>
+                            <span class="text-sm"><strong class="text-white">8,500+</strong> pincodes</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3">
+                            <span class="material-icons-outlined text-primary-400">local_shipping</span>
+                            <span class="text-sm"><strong class="text-white">All CV</strong> brands covered</span>
+                        </div>
+                        <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3">
+                            <span class="material-icons-outlined text-primary-400">payments</span>
+                            <span class="text-sm"><strong class="text-white">Transparent</strong> pricing</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="tel:1800XXXXXXX" class="gradient-orange text-white px-8 py-4 rounded-xl font-bold text-lg shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all flex items-center justify-center gap-3">
+                            <span class="material-icons">call</span>
+                            Call 1800-309-XXXX
+                        </a>
+                        <a href="https://wa.me/91XXXXXXXXXX" class="bg-green-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition-all flex items-center justify-center gap-3">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            WhatsApp Now
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Request Form -->
+                <div id="request" class="relative">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-primary-500 to-yellow-500 rounded-2xl blur opacity-20"></div>
+                    <div class="relative bg-white rounded-2xl p-6 lg:p-8 shadow-2xl text-gray-800">
+                        <div class="flex items-center gap-3 mb-6">
+                            <div class="w-10 h-10 gradient-orange rounded-lg flex items-center justify-center">
+                                <span class="material-icons text-white">emergency</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-gray-900">Request Assistance</h3>
+                                <p class="text-sm text-gray-500">We'll call you back in 2 minutes</p>
+                            </div>
+                        </div>
+
+                        <form class="space-y-4">
+                            <div class="grid grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1.5">Your Name</label>
+                                    <input type="text" placeholder="Full name" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-medium text-gray-700 mb-1.5">Mobile Number</label>
+                                    <input type="tel" placeholder="10 digit number" class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1.5">Vehicle Type</label>
+                                <select class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all appearance-none">
+                                    <option>Select your vehicle</option>
+                                    <option>LCV - Tata Ace, Mahindra Bolero Pickup, Ashok Leyland Dost</option>
+                                    <option>ICV - Eicher Pro 1000, Tata Ultra, BharatBenz 914</option>
+                                    <option>HCV - Tata Prima, Ashok Leyland 4825, BharatBenz 3523</option>
+                                    <option>Trailer / Multi-Axle Vehicle</option>
+                                    <option>Bus / Passenger Commercial Vehicle</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-1.5">Issue Type</label>
+                                <select class="w-full px-4 py-3 bg-gray-50 border border-gray-200 rounded-xl focus:ring-2 focus:ring-primary-500 focus:border-primary-500 outline-none transition-all appearance-none">
+                                    <option>What's the problem?</option>
+                                    <option>Engine breakdown / Not starting</option>
+                                    <option>Tyre puncture / Burst tyre</option>
+                                    <option>Brake failure / Brake issue</option>
+                                    <option>Electrical / Battery problem</option>
+                                    <option>Out of fuel / Fuel delivery needed</option>
+                                    <option>Accident / Towing required</option>
+                                    <option>Clutch / Gearbox issue</option>
+                                    <option>Other mechanical problem</option>
+                                </select>
+                            </div>
+                            <button type="submit" class="w-full gradient-orange text-white py-4 rounded-xl font-bold text-lg shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all flex items-center justify-center gap-2">
+                                <span class="material-icons">send</span>
+                                Request Callback
+                            </button>
+                        </form>
+
+                        <div class="mt-4 flex items-center justify-center gap-4 text-xs text-gray-500">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-sm">verified_user</span>
+                                Verified Mechanics
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-sm">lock</span>
+                                Secure & Private
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By - Logo Marquee -->
+    <section class="py-10 bg-gray-50 border-y border-gray-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 mb-6">
+            <p class="text-center text-sm font-medium text-gray-500 uppercase tracking-wider">Trusted by India's Leading Logistics & Fleet Companies</p>
+        </div>
+        <div class="relative">
+            <div class="flex logo-marquee">
+                <!-- First set of logos -->
+                <div class="flex items-center gap-12 px-6">
+                    <img src="logos/delhivery.png" alt="Delhivery" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/dtdc.png" alt="DTDC" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/bluedart.png" alt="Blue Dart" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/ecomexpress.png" alt="Ecom Express" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/tatamotors.png" alt="Tata Motors" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/ashokleyland.png" alt="Ashok Leyland" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/mahindra.png" alt="Mahindra" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/safexpress.png" alt="Safexpress" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                </div>
+                <!-- Duplicate set for seamless loop -->
+                <div class="flex items-center gap-12 px-6">
+                    <img src="logos/delhivery.png" alt="Delhivery" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/dtdc.png" alt="DTDC" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/bluedart.png" alt="Blue Dart" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/ecomexpress.png" alt="Ecom Express" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/tatamotors.png" alt="Tata Motors" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/ashokleyland.png" alt="Ashok Leyland" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/mahindra.png" alt="Mahindra" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                    <img src="logos/safexpress.png" alt="Safexpress" class="h-8 grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Stats Section -->
+    <section class="py-16 lg:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Driving Impact Across India
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">
+                    Every number tells a story of a fleet owner who met their deadline, a driver who got home safe, and a business that kept running.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+                <div class="bg-gradient-to-br from-primary-50 to-orange-50 rounded-2xl p-6 lg:p-8 text-center border border-primary-100">
+                    <div class="w-14 h-14 gradient-orange rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-orange-500/30">
+                        <span class="material-icons-outlined text-white text-2xl">local_shipping</span>
+                    </div>
+                    <div class="text-4xl lg:text-5xl font-extrabold stat-number mb-2">50,000+</div>
+                    <div class="text-gray-600 font-medium">Rescues Completed</div>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-6 lg:p-8 text-center border border-blue-100">
+                    <div class="w-14 h-14 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-blue-500/30">
+                        <span class="material-icons-outlined text-white text-2xl">pin_drop</span>
+                    </div>
+                    <div class="text-4xl lg:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-indigo-600 mb-2">8,500+</div>
+                    <div class="text-gray-600 font-medium">Pincodes Covered</div>
+                </div>
+
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-2xl p-6 lg:p-8 text-center border border-green-100">
+                    <div class="w-14 h-14 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-green-500/30">
+                        <span class="material-icons-outlined text-white text-2xl">engineering</span>
+                    </div>
+                    <div class="text-4xl lg:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-green-600 to-emerald-600 mb-2">2,400+</div>
+                    <div class="text-gray-600 font-medium">Service Partners</div>
+                </div>
+
+                <div class="bg-gradient-to-br from-purple-50 to-violet-50 rounded-2xl p-6 lg:p-8 text-center border border-purple-100">
+                    <div class="w-14 h-14 bg-gradient-to-br from-purple-500 to-violet-600 rounded-xl flex items-center justify-center mx-auto mb-4 shadow-lg shadow-purple-500/30">
+                        <span class="material-icons-outlined text-white text-2xl">groups</span>
+                    </div>
+                    <div class="text-4xl lg:text-5xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-600 to-violet-600 mb-2">500+</div>
+                    <div class="text-gray-600 font-medium">Fleet Partners</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 lg:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12 lg:mb-16">
+                <div class="inline-flex items-center gap-2 bg-primary-100 text-primary-700 rounded-full px-4 py-1.5 text-sm font-semibold mb-4">
+                    <span class="material-icons text-base">auto_awesome</span>
+                    360° Vehicle Care
+                </div>
+                <h2 class="text-3xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Complete Breakdown Solutions
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                    From minor repairs to major breakdowns — we've got every situation covered so your cargo reaches on time.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+                <!-- Service 1 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-primary-500 to-orange-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=600" alt="Mechanic repairing truck" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">build_circle</span>
+                            </div>
+                        </div>
+                        <span class="absolute top-4 left-4 bg-white text-primary-600 text-xs font-bold px-3 py-1 rounded-full">MOST REQUESTED</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">On-Road Breakdown Repair</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Engine, brake, electrical, clutch — our trained mechanics reach your location with parts and fix it on-spot. No towing needed for most issues.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                45 min response
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                All CV brands
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-blue-500 to-indigo-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1578844251758-2f71da64c96f?w=600" alt="Tyre service" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">trip_origin</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Tyre Repair & Replacement</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Puncture, burst, or need a new tyre? We carry all sizes from MRF, Apollo, CEAT, JK Tyre. On-spot fitting with wheel balancing.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                New & retread
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                All sizes
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-amber-500 to-yellow-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1597701402887-bc2db241ce65?q=80&w=2068&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=600" alt="Fuel delivery" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">local_gas_station</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Emergency Fuel Delivery</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Ran out of diesel? We deliver fuel directly to your location. No towing needed. Current pump rates + small delivery charge. AdBlue available.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Min 20L
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Fair pricing
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-green-500 to-emerald-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=600" alt="Replacement truck" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">swap_horiz</span>
+                            </div>
+                        </div>
+                        <span class="absolute top-4 left-4 bg-white text-green-600 text-xs font-bold px-3 py-1 rounded-full">GAME CHANGER</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Replacement Vehicle</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Major breakdown? We arrange a replacement truck to transfer your cargo and continue delivery. Your customer never knows there was an issue.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                500+ standby
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                All tonnage
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-red-500 to-rose-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1686966933735-305bd8fe0a77?q=80&w=1937&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=600" alt="Towing" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">rv_hookup</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Towing & Crane Service</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            When on-spot repair isn't possible, our heavy-duty towing and crane services get your vehicle to the nearest authorized workshop safely.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Up to 50T
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Flatbed available
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="service-card bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100">
+                    <div class="h-48 bg-gradient-to-br from-purple-500 to-violet-600 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=600" alt="Battery service" class="w-full h-full object-cover mix-blend-overlay opacity-60">
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-white/20 backdrop-blur rounded-2xl flex items-center justify-center">
+                                <span class="material-icons text-white text-3xl">battery_charging_full</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-900 mb-2">Battery & Electrical</h3>
+                        <p class="text-gray-600 text-sm mb-4">
+                            Jump start, battery replacement, alternator repair, wiring issues — we handle all electrical problems. Exide, Amaron batteries available.
+                        </p>
+                        <div class="flex items-center gap-4 text-sm text-gray-500 mb-4">
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Instant jump
+                            </span>
+                            <span class="flex items-center gap-1">
+                                <span class="material-icons text-green-500 text-base">check_circle</span>
+                                Warranty
+                            </span>
+                        </div>
+                        <a href="#" class="text-primary-500 font-semibold text-sm flex items-center gap-1 hover:gap-2 transition-all">
+                            Learn More <span class="material-icons text-base">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="how-it-works" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12 lg:mb-16">
+                <h2 class="text-3xl lg:text-5xl font-bold text-gray-900 mb-4">
+                    Help Arrives in 3 Steps
+                </h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">
+                    Simple, fast, transparent. From your call to back on the road.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 lg:gap-12">
+                <div class="text-center relative">
+                    <div class="hidden md:block absolute top-12 left-1/2 w-full h-0.5 bg-gradient-to-r from-primary-500 to-primary-200"></div>
+                    <div class="relative inline-flex items-center justify-center w-24 h-24 gradient-orange rounded-2xl shadow-lg shadow-orange-500/30 mb-6">
+                        <span class="material-icons text-white text-4xl">call</span>
+                        <span class="absolute -top-2 -right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-primary-500 font-bold shadow-lg">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Call or Request</h3>
+                    <p class="text-gray-600">
+                        Call our 24/7 helpline or submit a request. Share your location and describe the issue.
+                    </p>
+                </div>
+
+                <div class="text-center relative">
+                    <div class="hidden md:block absolute top-12 left-1/2 w-full h-0.5 bg-gradient-to-r from-primary-200 to-primary-100"></div>
+                    <div class="relative inline-flex items-center justify-center w-24 h-24 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-2xl shadow-lg shadow-blue-500/30 mb-6">
+                        <span class="material-icons text-white text-4xl">location_searching</span>
+                        <span class="absolute -top-2 -right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-blue-500 font-bold shadow-lg">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Track in Real-Time</h3>
+                    <p class="text-gray-600">
+                        We dispatch the nearest mechanic. Track their live location and get accurate ETA updates.
+                    </p>
+                </div>
+
+                <div class="text-center">
+                    <div class="relative inline-flex items-center justify-center w-24 h-24 bg-gradient-to-br from-green-500 to-emerald-600 rounded-2xl shadow-lg shadow-green-500/30 mb-6">
+                        <span class="material-icons text-white text-4xl">check_circle</span>
+                        <span class="absolute -top-2 -right-2 w-8 h-8 bg-white rounded-full flex items-center justify-center text-green-500 font-bold shadow-lg">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900 mb-3">Back on Road</h3>
+                    <p class="text-gray-600">
+                        Issue fixed on-spot. Pay digitally, get GST invoice. Your cargo continues its journey.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Coverage Map Section -->
+    <section id="coverage" class="py-16 lg:py-24 gradient-dark text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
+                        <span class="material-icons text-primary-400 text-base">map</span>
+                        Pan-India Network
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl font-bold mb-6">
+                        Wherever Your Fleet Goes,<br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-yellow-400">We're Already There.</span>
+                    </h2>
+                    <p class="text-gray-300 text-lg mb-8">
+                        Strategic presence across all major highways, logistics corridors, and industrial hubs. From the Golden Quadrilateral to remote state highways — your trucks are never alone.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-6 mb-8">
+                        <div>
+                            <div class="text-3xl lg:text-4xl font-bold text-primary-400">15</div>
+                            <div class="text-gray-400 text-sm">States</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl lg:text-4xl font-bold text-primary-400">8,500+</div>
+                            <div class="text-gray-400 text-sm">Pincodes</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl lg:text-4xl font-bold text-primary-400">120+</div>
+                            <div class="text-gray-400 text-sm">Major Routes</div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-4">
+                        <h4 class="text-sm font-semibold text-gray-400 uppercase tracking-wider">Key Corridors Covered</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Delhi-Mumbai (NH48)</span>
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Delhi-Chennai (NH44)</span>
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Mumbai-Bangalore (NH48)</span>
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Chennai-Kolkata (NH16)</span>
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Mumbai-Pune Exp</span>
+                            <span class="bg-white/10 backdrop-blur rounded-full px-3 py-1.5 text-sm">Bangalore-Hyderabad</span>
+                            <span class="bg-primary-500/20 text-primary-400 rounded-full px-3 py-1.5 text-sm font-medium">+ All National Highways</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Map Visual -->
+                <div class="relative">
+                    <div class="absolute inset-0 bg-gradient-to-r from-primary-500/20 to-blue-500/20 rounded-3xl blur-3xl"></div>
+                    <div class="relative bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-8">
+                        <svg viewBox="0 0 400 450" class="w-full max-w-md mx-auto">
+                            <!-- India outline -->
+                            <path d="M200,30 C280,35 340,70 355,120 C370,170 375,220 365,270 C355,320 330,370 280,400 C230,430 180,435 140,410 C100,385 70,340 55,280 C40,220 45,160 70,110 C95,60 140,35 200,30 Z"
+                                  fill="url(#mapGradient)"
+                                  stroke="rgba(249, 115, 22, 0.5)"
+                                  stroke-width="2"/>
+
+                            <defs>
+                                <linearGradient id="mapGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:rgba(249, 115, 22, 0.2)"/>
+                                    <stop offset="100%" style="stop-color:rgba(59, 130, 246, 0.1)"/>
+                                </linearGradient>
+                            </defs>
+
+                            <!-- Major cities with pulse -->
+                            <g>
+                                <!-- Delhi -->
+                                <circle cx="195" cy="95" r="8" fill="#f97316">
+                                    <animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite"/>
+                                    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+                                </circle>
+                                <circle cx="195" cy="95" r="4" fill="#fff"/>
+
+                                <!-- Mumbai -->
+                                <circle cx="125" cy="220" r="8" fill="#3b82f6">
+                                    <animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+                                    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" begin="0.5s"/>
+                                </circle>
+                                <circle cx="125" cy="220" r="4" fill="#fff"/>
+
+                                <!-- Bangalore -->
+                                <circle cx="175" cy="330" r="8" fill="#10b981">
+                                    <animate attributeName="r" values="8;12;8" dur="2s" repeatCount="indefinite" begin="1s"/>
+                                    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite" begin="1s"/>
+                                </circle>
+                                <circle cx="175" cy="330" r="4" fill="#fff"/>
+
+                                <!-- Chennai -->
+                                <circle cx="225" cy="340" r="6" fill="#8b5cf6"/>
+
+                                <!-- Kolkata -->
+                                <circle cx="295" cy="190" r="6" fill="#ec4899"/>
+
+                                <!-- Hyderabad -->
+                                <circle cx="195" cy="265" r="6" fill="#f59e0b"/>
+
+                                <!-- Ahmedabad -->
+                                <circle cx="110" cy="165" r="5" fill="#06b6d4"/>
+
+                                <!-- Pune -->
+                                <circle cx="145" cy="255" r="5" fill="#84cc16"/>
+                            </g>
+
+                            <!-- Route lines -->
+                            <g stroke="rgba(249, 115, 22, 0.3)" stroke-width="2" stroke-dasharray="6 4" fill="none">
+                                <path d="M195,95 L125,220"/>
+                                <path d="M125,220 L175,330"/>
+                                <path d="M175,330 L225,340"/>
+                                <path d="M195,95 L295,190"/>
+                                <path d="M195,265 L175,330"/>
+                                <path d="M125,220 L145,255"/>
+                            </g>
+                        </svg>
+
+                        <!-- Legend -->
+                        <div class="flex justify-center gap-6 mt-6 text-xs text-gray-400">
+                            <span class="flex items-center gap-1.5">
+                                <span class="w-3 h-3 rounded-full bg-primary-500"></span> Service Hub
+                            </span>
+                            <span class="flex items-center gap-1.5">
+                                <span class="w-2 h-2 rounded-full bg-blue-500"></span> Active Zone
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fleet Section -->
+    <section id="fleet" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <!-- Content -->
+                <div>
+                    <div class="inline-flex items-center gap-2 bg-primary-100 text-primary-700 rounded-full px-4 py-1.5 text-sm font-semibold mb-6">
+                        <span class="material-icons text-base">business</span>
+                        For Fleet Owners & Transporters
+                    </div>
+                    <h2 class="text-3xl lg:text-5xl font-bold text-gray-900 mb-6">
+                        Annual Maintenance<br>
+                        <span class="text-primary-500">Contracts for Fleets</span>
+                    </h2>
+                    <p class="text-gray-600 text-lg mb-8">
+                        Managing 10+ vehicles? Get dedicated support with priority dispatch, fixed monthly pricing, and a single dashboard to track all breakdowns and repairs.
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-4 bg-gray-50 rounded-xl p-4">
+                            <div class="w-10 h-10 gradient-orange rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-icons text-white">speed</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Priority Dispatch</h4>
+                                <p class="text-sm text-gray-600">Your vehicles get serviced first. 30% faster average response time.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 bg-gray-50 rounded-xl p-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-icons text-white">dashboard</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Fleet Dashboard</h4>
+                                <p class="text-sm text-gray-600">Real-time tracking, breakdown history, and monthly analytics.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4 bg-gray-50 rounded-xl p-4">
+                            <div class="w-10 h-10 bg-gradient-to-br from-green-500 to-emerald-600 rounded-lg flex items-center justify-center shrink-0">
+                                <span class="material-icons text-white">savings</span>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-gray-900">Fixed Pricing</h4>
+                                <p class="text-sm text-gray-600">Starts ₹799/vehicle/month. No surprises, predictable costs.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#" class="inline-flex items-center gap-2 gradient-orange text-white px-8 py-4 rounded-xl font-bold shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all">
+                        Get Fleet Quote
+                        <span class="material-icons">arrow_forward</span>
+                    </a>
+                </div>
+
+                <!-- Fleet Partners Box -->
+                <div class="bg-gradient-to-br from-gray-900 to-gray-800 rounded-3xl p-8 text-white">
+                    <h3 class="text-xl font-bold mb-6">Trusted by 500+ Fleet Operators</h3>
+
+                    <div class="grid grid-cols-3 gap-4 mb-8">
+                        <div class="bg-white rounded-xl p-4 flex items-center justify-center h-16">
+                            <img src="logos/delhivery.png" alt="Delhivery" class="max-h-8 object-contain">
+                        </div>
+                        <div class="bg-white rounded-xl p-4 flex items-center justify-center h-16">
+                            <img src="logos/dtdc.png" alt="DTDC" class="max-h-8 object-contain">
+                        </div>
+                        <div class="bg-white rounded-xl p-4 flex items-center justify-center h-16">
+                            <img src="logos/bluedart.png" alt="Blue Dart" class="max-h-8 object-contain">
+                        </div>
+                        <div class="bg-white rounded-xl p-4 flex items-center justify-center h-16">
+                            <img src="logos/safexpress.png" alt="Safexpress" class="max-h-8 object-contain">
+                        </div>
+                        <div class="bg-white rounded-xl p-4 flex items-center justify-center h-16">
+                            <img src="logos/ecomexpress.png" alt="Ecom Express" class="max-h-8 object-contain">
+                        </div>
+                        <div class="bg-white/10 rounded-xl p-4 flex items-center justify-center h-16 text-sm text-gray-400">
+                            +495 more
+                        </div>
+                    </div>
+
+                    <div class="border-t border-white/10 pt-6">
+                        <div class="grid grid-cols-3 gap-4 text-center">
+                            <div>
+                                <div class="text-3xl font-bold text-primary-400">12,000+</div>
+                                <div class="text-xs text-gray-400">Vehicles Covered</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-primary-400">98%</div>
+                                <div class="text-xs text-gray-400">Renewal Rate</div>
+                            </div>
+                            <div>
+                                <div class="text-3xl font-bold text-primary-400">4.8</div>
+                                <div class="text-xs text-gray-400">Avg Rating</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-16 lg:py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
+                    Stories from the Road
+                </h2>
+                <p class="text-gray-600 max-w-xl mx-auto">
+                    Real rescues. Real impact. Hear from fleet owners and drivers who've experienced AutoFix.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center gap-1 text-yellow-500 mb-4">
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        "Our Tata Prima broke down near Bellary at 11:30 PM. Driver couldn't find any mechanic. AutoFix sent their mechanic <strong>Venkatesh</strong> who reached in 50 minutes with the right parts. Truck was running by 2 AM. Consignment reached Bangalore on time."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-full flex items-center justify-center text-white font-bold">RK</div>
+                        <div>
+                            <div class="font-bold text-gray-900">Rajendra Kumar</div>
+                            <div class="text-sm text-gray-500">Fleet Owner, 18 trucks • Hyderabad</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center gap-1 text-yellow-500 mb-4">
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        "Diesel finished near Anantapur - faulty gauge. Sunday night, no pump nearby. AutoFix delivered <strong>50 litres in 40 minutes</strong>. Fair rate - pump price plus ₹500 delivery. Their tracking feature is excellent. Saved us from a very difficult situation."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-600 rounded-full flex items-center justify-center text-white font-bold">PS</div>
+                        <div>
+                            <div class="font-bold text-gray-900">Prakash Sharma</div>
+                            <div class="text-sm text-gray-500">Fleet Manager • Mumbai</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100">
+                    <div class="flex items-center gap-1 text-yellow-500 mb-4">
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                        <span class="material-icons text-lg">star</span>
+                    </div>
+                    <p class="text-gray-700 mb-6 leading-relaxed">
+                        "Trailer's rear axle cracked near Tumkur. Major repair - 2 day wait. AutoFix arranged <strong>replacement truck in 4 hours</strong>, transferred 22 tons of steel coils with crane. Customer in Chennai got delivery on time. Outstanding coordination."
+                    </p>
+                    <div class="flex items-center gap-3 pt-4 border-t border-gray-100">
+                        <div class="w-12 h-12 bg-gradient-to-br from-purple-500 to-violet-600 rounded-full flex items-center justify-center text-white font-bold">VK</div>
+                        <div>
+                            <div class="font-bold text-gray-900">Vijay Kumar</div>
+                            <div class="text-sm text-gray-500">Owner, 35 trucks • Bangalore</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partner CTA -->
+    <section class="py-12 bg-primary-50 border-y border-primary-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="flex items-center gap-4">
+                    <div class="w-14 h-14 gradient-orange rounded-xl flex items-center justify-center shadow-lg shadow-orange-500/30">
+                        <span class="material-icons text-white text-2xl">handshake</span>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">Are You a Mechanic or Towing Operator?</h3>
+                        <p class="text-gray-600">Join our network of 2,400+ service partners. Regular leads, on-time payments.</p>
+                    </div>
+                </div>
+                <a href="#" class="gradient-orange text-white px-6 py-3 rounded-xl font-bold flex items-center gap-2 shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all">
+                    Become a Partner
+                    <span class="material-icons">arrow_forward</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="py-16 lg:py-24 gradient-hero text-white relative overflow-hidden">
+        <div class="absolute inset-0">
+            <div class="absolute top-0 right-0 w-96 h-96 bg-primary-500/20 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-72 h-72 bg-blue-500/20 rounded-full blur-3xl"></div>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur rounded-full px-4 py-2 mb-8">
+                <span class="relative flex h-2 w-2">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-green-500"></span>
+                </span>
+                <span class="text-sm text-green-400 font-medium">Support team available now</span>
+            </div>
+
+            <h2 class="text-3xl lg:text-5xl font-bold mb-6">
+                Vehicle Breakdown?<br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary-400 to-yellow-400">We'll Handle It.</span>
+            </h2>
+            <p class="text-xl text-gray-300 mb-10 max-w-2xl mx-auto">
+                One call. That's all it takes. Get back on the road and meet your delivery deadline.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="tel:1800XXXXXXX" class="gradient-orange text-white px-10 py-5 rounded-xl font-bold text-xl shadow-lg shadow-orange-500/30 hover:shadow-orange-500/50 transition-all flex items-center justify-center gap-3">
+                    <span class="material-icons text-2xl">call</span>
+                    1800-309-XXXX
+                </a>
+                <a href="https://wa.me/91XXXXXXXXXX" class="bg-white/10 backdrop-blur border border-white/20 text-white px-10 py-5 rounded-xl font-bold text-xl hover:bg-white/20 transition-all flex items-center justify-center gap-3">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid md:grid-cols-2 lg:grid-cols-5 gap-8 mb-12">
+                <!-- Brand -->
+                <div class="lg:col-span-2">
+                    <a href="#" class="flex items-center gap-2.5 mb-4">
+                        <div class="w-11 h-11 gradient-orange rounded-xl flex items-center justify-center">
+                            <span class="material-icons text-white text-2xl">build</span>
+                        </div>
+                        <div>
+                            <span class="text-2xl font-bold text-white">Auto<span class="text-primary-500">Fix</span></span>
+                        </div>
+                    </a>
+                    <p class="text-sm mb-6 max-w-sm">
+                        India's largest commercial vehicle breakdown assistance network. 24/7 on-road support for trucks, trailers, and buses across 8,500+ pincodes.
+                    </p>
+                    <div class="flex gap-3">
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-white/5 rounded-lg flex items-center justify-center hover:bg-white/10 transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.233 7.462-1.214 0-2.354-.629-2.758-1.379l-.749 2.848c-.269 1.045-1.004 2.352-1.498 3.146 1.123.345 2.306.535 3.55.535 6.607 0 11.985-5.365 11.985-11.987C23.97 5.39 18.592.026 11.985.026L12.017 0z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Services</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">Breakdown Repair</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Tyre Service</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Fuel Delivery</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Replacement Vehicle</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Towing & Crane</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Battery Service</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Coverage Area</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Partner With Us</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Careers</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blog</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h4 class="text-white font-bold mb-4">Contact</h4>
+                    <ul class="space-y-3 text-sm">
+                        <li>
+                            <div class="text-xs text-gray-500 mb-0.5">24/7 Helpline</div>
+                            <a href="tel:1800XXXXXXX" class="text-primary-400 font-bold text-lg">1800-309-XXXX</a>
+                        </li>
+                        <li>
+                            <div class="text-xs text-gray-500 mb-0.5">Email</div>
+                            <a href="mailto:help@autofix.in" class="hover:text-white transition-colors">help@autofix.in</a>
+                        </li>
+                        <li>
+                            <div class="text-xs text-gray-500 mb-0.5">Head Office</div>
+                            <span>Hyderabad, Telangana</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <div class="text-sm">
+                    © 2025 AutoFix. A unit of Auto-Kart Solutions Pvt. Ltd. All rights reserved.
+                </div>
+                <div class="flex gap-6 text-sm">
+                    <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="hover:text-white transition-colors">Refund Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating CTA (Mobile) -->
+    <div class="fixed bottom-0 left-0 right-0 z-50 md:hidden bg-white border-t border-gray-200 p-3 shadow-lg">
+        <div class="flex gap-2">
+            <a href="tel:1800XXXXXXX" class="flex-1 gradient-orange text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+                <span class="material-icons">call</span>
+                Call Now
+            </a>
+            <a href="https://wa.me/91XXXXXXXXXX" class="flex-1 bg-green-500 text-white py-3 rounded-xl font-bold flex items-center justify-center gap-2">
+                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                WhatsApp
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
